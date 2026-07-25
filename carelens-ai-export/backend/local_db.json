@@ -1,0 +1,281 @@
+{
+  "patients": [
+    {
+      "patient_name": "John Doe",
+      "age": 52,
+      "gender": "Male",
+      "current_conditions": "Type 2 Diabetes Mellitus, Essential Hypertension, Mild Hypokalemia",
+      "current_medications": [
+        "Metformin 500mg",
+        "Furosemide 40mg"
+      ],
+      "latest_risk_level": "High",
+      "last_report_date": "2026-07-22T16:34:57.001726",
+      "latest_report_id": "rep_1784718297",
+      "_id": "patients_1_1784718297",
+      "created_at": "2026-07-22T16:34:57.002722"
+    }
+  ],
+  "reports": [
+    {
+      "report_id": "rep_1784718297",
+      "filename": "Test Report",
+      "patient_name": "John Doe",
+      "age": 52,
+      "gender": "Male",
+      "diagnosis": "Type 2 Diabetes Mellitus, Essential Hypertension, Mild Hypokalemia",
+      "medications": [
+        "Metformin 500mg",
+        "Furosemide 40mg"
+      ],
+      "lab_values": {
+        "glucose": 185.0,
+        "cholesterol": 250.0,
+        "potassium": 3.1,
+        "creatinine": 1.1,
+        "hba1c": 7.4,
+        "hemoglobin": 14.2,
+        "wbc": 7.8,
+        "systolic_bp": 138,
+        "diastolic_bp": 88
+      },
+      "findings": [
+        {
+          "parameter": "Fasting Blood Glucose",
+          "key": "glucose",
+          "value": 185.0,
+          "unit": "mg/dL",
+          "reference": "70 - 140",
+          "status": "High",
+          "severity": "high",
+          "message": "Elevated Glucose (185.0 mg/dL > 140 mg/dL): High risk for Hyperglycemia / Diabetes mellitus."
+        },
+        {
+          "parameter": "Total Cholesterol",
+          "key": "cholesterol",
+          "value": 250.0,
+          "unit": "mg/dL",
+          "reference": "125 - 240",
+          "status": "High",
+          "severity": "medium",
+          "message": "High Total Cholesterol (250.0 mg/dL > 240 mg/dL): Elevated Hyperlipidemia & Cardiovascular disease risk."
+        },
+        {
+          "parameter": "Serum Potassium",
+          "key": "potassium",
+          "value": 3.1,
+          "unit": "mEq/L",
+          "reference": "3.5 - 5.1",
+          "status": "Low",
+          "severity": "medium",
+          "message": "Hypokalemia Alert: Serum Potassium (3.1 mEq/L < 3.5 mEq/L) increases arrhythmia risk."
+        },
+        {
+          "parameter": "Serum Creatinine",
+          "key": "creatinine",
+          "value": 1.1,
+          "unit": "mg/dL",
+          "reference": "0.6 - 1.3",
+          "status": "Normal",
+          "severity": "low",
+          "message": "Serum Creatinine is within normal limits (1.1 mg/dL)."
+        },
+        {
+          "parameter": "Hemoglobin A1c",
+          "key": "hba1c",
+          "value": 7.4,
+          "unit": "%",
+          "reference": "4.0 - 5.7",
+          "status": "High",
+          "severity": "high",
+          "message": "Elevated HbA1c (7.4% > 5.7%): Consistent with Prediabetes/Diabetes."
+        },
+        {
+          "parameter": "Hemoglobin",
+          "key": "hemoglobin",
+          "value": 14.2,
+          "unit": "g/dL",
+          "reference": "12.0 - 17.5",
+          "status": "Normal",
+          "severity": "low",
+          "message": "Hemoglobin is within normal limits (14.2 g/dL)."
+        },
+        {
+          "parameter": "White Blood Cells",
+          "key": "wbc",
+          "value": 7.8,
+          "unit": "k/uL",
+          "reference": "4.5 - 11.0",
+          "status": "Normal",
+          "severity": "low",
+          "message": "White Blood Cells is within normal limits (7.8 k/uL)."
+        },
+        {
+          "parameter": "Systolic BP",
+          "key": "systolic_bp",
+          "value": 138,
+          "unit": "mmHg",
+          "reference": "90 - 130",
+          "status": "High",
+          "severity": "medium",
+          "message": "High level of Systolic BP (138 mmHg)."
+        },
+        {
+          "parameter": "Diastolic BP",
+          "key": "diastolic_bp",
+          "value": 88,
+          "unit": "mmHg",
+          "reference": "60 - 85",
+          "status": "High",
+          "severity": "medium",
+          "message": "High level of Diastolic BP (88 mmHg)."
+        }
+      ],
+      "drug_alerts": [
+        {
+          "drug": "Furosemide",
+          "condition": "Hypokalemia (Low Potassium)",
+          "severity": "CRITICAL",
+          "title": "Severe Drug-Lab Interaction: Furosemide & Hypokalemia",
+          "message": "Furosemide is a loop diuretic that promotes renal potassium excretion. Administering Furosemide with a serum potassium of 3.1 mEq/L (< 3.5 mEq/L) can trigger severe muscle cramps, weakness, and fatal ventricular cardiac dysrhythmias.",
+          "recommendation": "Consult physician for immediate oral/IV potassium re-supplementation and close electrolyte monitoring."
+        }
+      ],
+      "risks": {
+        "diabetes_risk": {
+          "score": 98,
+          "level": "High",
+          "factors": [
+            "Fasting Glucose",
+            "HbA1c"
+          ]
+        },
+        "heart_risk": {
+          "score": 80,
+          "level": "High",
+          "factors": [
+            "Total Cholesterol",
+            "Systolic BP"
+          ]
+        },
+        "kidney_risk": {
+          "score": 30,
+          "level": "Low",
+          "factors": [
+            "Serum Creatinine",
+            "Glycemic control"
+          ]
+        }
+      },
+      "reminders": [
+        {
+          "type": "Diabetes Protocol",
+          "title": "HbA1c & Fasting Glucose Screening",
+          "frequency": "Every 3 months",
+          "urgent": true,
+          "description": "Schedule a follow-up HbA1c test in 90 days to evaluate long-term glycemic trends."
+        },
+        {
+          "type": "Cardiac Care",
+          "title": "Cardiology Follow-Up & Fasting Lipid Panel",
+          "frequency": "Within 4 weeks",
+          "urgent": false,
+          "description": "Consult cardiologist for comprehensive cardiovascular risk management and lipid control."
+        },
+        {
+          "type": "Electrolyte Monitoring",
+          "title": "Repeat Serum Electrolyte Panel",
+          "frequency": "Within 48 - 72 hours",
+          "urgent": true,
+          "description": "Repeat blood test to confirm serum potassium normalization following dietary/medication adjustment."
+        }
+      ],
+      "doctor_summary": "CLINICAL REVIEW FOR PATIENT JOHN DOE (52Y/M):\n1. METABOLIC: Markedly elevated fasting blood glucose of 185.0 mg/dL (ref <140 mg/dL), indicating sub-optimal glycemic control in the context of Type 2 Diabetes Mellitus.\n2. ELECTROLYTES: Serum potassium is low at 3.1 mEq/L (Hypokalemia, ref 3.5-5.1 mEq/L). CRITICAL SAFETY ALERT: Patient is currently prescribed Furosemide (loop diuretic), which exacerbates renal potassium wasting and elevates risk for cardiac rhythm disturbances.\n3. CARDIOVASCULAR: Total cholesterol elevated to 250.0 mg/dL (ref <240 mg/dL). High cardiovascular risk score (80%).",
+      "patient_summary": "Hello John Doe, here is a simple summary of your latest medical test results:\n\n\u2022 Blood Sugar (Glucose): Your level is 185.0 mg/dL, which is higher than the target range. This means your body needs extra support managing sugar.\n\u2022 Potassium: Your potassium level is 3.1 mEq/L, which is slightly low. Because you take Furosemide (a water pill), low potassium can make you feel weak or cause muscle cramps.\n\u2022 Cholesterol: Your total cholesterol is 250.0 mg/dL, which is higher than recommended.\n\nPlease share these results with your doctor so they can safely fine-tune your medications and potassium intake.",
+      "immediate_actions": [
+        "Contact prescribing physician regarding low potassium (3.1 mEq/L) while taking Furosemide.",
+        "Maintain adequate oral hydration and monitor for muscle weakness or palpitations."
+      ],
+      "this_week_actions": [
+        "Track daily blood glucose readings morning and evening.",
+        "Follow a low-glycemic, cardio-protective dietary plan rich in dietary potassium (unless advised otherwise)."
+      ],
+      "next_visit_actions": [
+        "Request a repeat Serum Electrolyte & Potassium Panel.",
+        "Discuss HbA1c test and potential adjustment of Metformin / Furosemide dosages."
+      ],
+      "upload_date": "2026-07-22T16:34:57.001726",
+      "_id": "reports_1_1784718297",
+      "created_at": "2026-07-22T16:34:57.001758"
+    }
+  ],
+  "diagnoses": [
+    {
+      "patient_name": "John Doe",
+      "report_id": "rep_1784718297",
+      "diagnosis": "Type 2 Diabetes Mellitus, Essential Hypertension, Mild Hypokalemia",
+      "date": "2026-07-22T16:34:57.001726",
+      "_id": "diagnoses_1_1784718297",
+      "created_at": "2026-07-22T16:34:57.003340"
+    }
+  ],
+  "medications": [
+    {
+      "patient_name": "John Doe",
+      "report_id": "rep_1784718297",
+      "medications": [
+        "Metformin 500mg",
+        "Furosemide 40mg"
+      ],
+      "alerts": [
+        {
+          "drug": "Furosemide",
+          "condition": "Hypokalemia (Low Potassium)",
+          "severity": "CRITICAL",
+          "title": "Severe Drug-Lab Interaction: Furosemide & Hypokalemia",
+          "message": "Furosemide is a loop diuretic that promotes renal potassium excretion. Administering Furosemide with a serum potassium of 3.1 mEq/L (< 3.5 mEq/L) can trigger severe muscle cramps, weakness, and fatal ventricular cardiac dysrhythmias.",
+          "recommendation": "Consult physician for immediate oral/IV potassium re-supplementation and close electrolyte monitoring."
+        }
+      ],
+      "date": "2026-07-22T16:34:57.001726",
+      "_id": "medications_1_1784718297",
+      "created_at": "2026-07-22T16:34:57.003887"
+    }
+  ],
+  "risk_scores": [
+    {
+      "patient_name": "John Doe",
+      "report_id": "rep_1784718297",
+      "risks": {
+        "diabetes_risk": {
+          "score": 98,
+          "level": "High",
+          "factors": [
+            "Fasting Glucose",
+            "HbA1c"
+          ]
+        },
+        "heart_risk": {
+          "score": 80,
+          "level": "High",
+          "factors": [
+            "Total Cholesterol",
+            "Systolic BP"
+          ]
+        },
+        "kidney_risk": {
+          "score": 30,
+          "level": "Low",
+          "factors": [
+            "Serum Creatinine",
+            "Glycemic control"
+          ]
+        }
+      },
+      "overall_risk": "High",
+      "date": "2026-07-22T16:34:57.001726",
+      "_id": "risk_scores_1_1784718297",
+      "created_at": "2026-07-22T16:34:57.004428"
+    }
+  ]
+}
